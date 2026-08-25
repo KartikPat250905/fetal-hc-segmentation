@@ -5,10 +5,10 @@ then estimate head circumference (HC) in millimetres. The pipeline takes each HC
 annotation outline, turns it into a filled mask, trains a binary segmentation model,
 fits an ellipse to the prediction, and converts that ellipse from pixels to
 millimetres using the image spacing. The final measurements are compared against the
-reference HC values with regression and Bland-Altman analysis.
+reference HC values using regression and Bland-Altman analysis.
 
-This is a research project, not a clinical tool. It should not replace a trained
-sonographer or doctor.
+This is a research project rather than a clinical tool, so it should not be used as
+a replacement for a trained sonographer or doctor.
 
 ## What the pipeline does
 
@@ -72,10 +72,10 @@ data/raw/
 ```
 
 The loader uses the labeled `training_set` folder to make its own train, validation,
-and test split. The annotation files are thin skull outlines, not filled masks, so
-`data_loader.py` fills the largest contour before training. The official HC18 test
-set is optional for this project because its reference HC labels are hidden, so it
-cannot be used for the reported supervised evaluation.
+and test split. The annotation files are thin skull outlines rather than filled masks,
+so `data_loader.py` fills the largest contour before training. The official HC18 test
+set is optional for this project because its reference HC labels are hidden, which
+means it cannot be used for the reported supervised evaluation.
 
 Before moving on, check that the files are there:
 
