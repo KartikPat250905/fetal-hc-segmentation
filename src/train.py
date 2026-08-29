@@ -33,8 +33,8 @@ def parse_args():
 
 def main():
     args = parse_args()
-    MODELS_DIR.mkdir(exist_ok=True)
-    FIG_DIR.mkdir(exist_ok=True)
+    MODELS_DIR.mkdir(parents=True, exist_ok=True)
+    FIG_DIR.mkdir(parents=True, exist_ok=True)
 
     print(f"GPUs visible: {tf.config.list_physical_devices('GPU')}")
 

@@ -10,6 +10,10 @@ reference HC values using regression and Bland-Altman analysis.
 This is a research project rather than a clinical tool, so it should not be used as
 a replacement for a trained sonographer or doctor.
 
+A good first pass is to confirm the dataset is present, then run the loader once to
+check the preprocessing pipeline before starting model training. This helps catch
+basic setup mistakes early.
+
 ## What the pipeline does
 
 1. Reads the HC18 ultrasound images, annotation outlines, and metadata.
@@ -45,6 +49,12 @@ environment_setup.md   WSL2 and CUDA setup notes
 requirements.txt       Python dependencies
 README.md              Project guide
 ```
+
+## Pretrained model
+
+Available on Hugging Face:
+
+- [best_unet.keras](https://huggingface.co/KartikPat250905/hc-segmentation-model/blob/main/best_unet.keras)
 
 ## Requirements
 
