@@ -255,6 +255,22 @@ The positive bias means the model tended to overestimate HC in that run. The hig
 correlation shows the predictions tracked the reference values closely, but it does
 not by itself prove agreement for individual images.
 
+### Example segmentation results
+
+The five highest-Dice cases from the held-out validation split, showing the
+original ultrasound, the ground-truth skull outline, and the model's predicted
+outline:
+
+![Top 5 segmentation results](figures/readme_top5_grid.png)
+
+| Image | Dice |
+|---|---:|
+| 702_HC.png | 0.9955 |
+| 695_HC.png | 0.9953 |
+| 710_HC.png | 0.9952 |
+| 703_HC.png | 0.9950 |
+| 752_HC.png | 0.9950 |
+
 ### Result-count note
 
 The old result summary mentions both 806 labelled images and split sizes of 701
